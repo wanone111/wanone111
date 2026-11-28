@@ -12,7 +12,7 @@ jobs:
     steps:
       - uses: anmol098/waka-readme-stats@master
         with:
-          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }}
+          WAKATIME_API_KEY: ${{ secrets.WAKATIME_API_KEY }} # Store a WakaTime OAuth access token in this secret, not the editor API key.
           GH_TOKEN: ${{ secrets.GH_TOKEN }}
           SHOW_LINES_OF_CODE: "True" # 显示截至日期写入的代码行数
           SHOW_LOC_CHART: "False" # 年份不同季度编写的代码行数
